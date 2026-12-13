@@ -1,6 +1,99 @@
 {
   "rewrites": [
-    { "source": "/review", "destination": "/index.html" },
-    { "source": "/review/", "destination": "/index.html" }
+    {
+      "source": "/review",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/review/",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/about.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/work",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/work.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/case-study",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/case-study.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/how-we-work",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/how-we-work.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/what-we-build",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/what-we-build.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artofflow/:path*",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
